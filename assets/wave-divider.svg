@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 16" width="1200" height="16" role="presentation">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7AA2F7" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#BB9AF7" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#F7768E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7DCFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DCFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#BB9AF7" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="barClip">
+      <rect x="40" y="6.5" width="1120" height="3" rx="1.5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="40" y="6.5" width="1120" height="3" rx="1.5" fill="url(#lineBase)"/>
+
+  <g clip-path="url(#barClip)">
+    <rect x="-260" y="6.5" width="260" height="3" fill="url(#beam)">
+      <animate attributeName="x" from="-260" to="1220" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

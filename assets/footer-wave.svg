@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E1E"/>
+      <stop offset="55%" stop-color="#141A35"/>
+      <stop offset="100%" stop-color="#1C163B"/>
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DCFFF"/>
+      <stop offset="50%" stop-color="#BB9AF7"/>
+      <stop offset="100%" stop-color="#F7768E"/>
+    </linearGradient>
+
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#BB9AF7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7DCFFF" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7768E" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#7AA2F7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#BB9AF7" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="130" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="130" fill="url(#footerBg)"/>
+
+    <!-- Animated Waves -->
+    <path d="M 0 88 Q 150 64 300 88 T 600 88 T 900 88 T 1200 88 T 1500 88 T 1800 88 T 2100 88 T 2400 88 L 2400 130 L 0 130 Z" fill="url(#fWave1)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0 100 Q 150 82 300 100 T 600 100 T 900 100 T 1200 100 T 1500 100 T 1800 100 T 2100 100 T 2400 100 L 2400 130 L 0 130 Z" fill="url(#fWave2)">
+      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="19s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="600" y="48" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="url(#textGrad)">Thanks for stopping by!</text>
+    <text x="600" y="76" text-anchor="middle" class="mono" font-size="13" fill="#A9B1D6">Let's connect &amp; build something impactful together  ·  @cuonghk1108</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="128" rx="17" ry="17" fill="none" stroke="url(#textGrad)" stroke-width="1.2" stroke-opacity="0.4"/>
+</svg>
